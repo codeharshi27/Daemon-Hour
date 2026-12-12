@@ -1,14 +1,18 @@
-UpdateGuard — App Update Age
+## UpdateGuard — App Update Age
+
 An Android app developed for PS 09 at the Daemon Hour hackathon, held November 17–18, 2026.
 
-Result
+## Result
+
 Our team placed 4th out of 26 teams.
 
-About the challenge
+## About the challenge
+
 The challenge was to help users find installed apps that may not have been updated recently.
 
-What I built
-Features:
+## What I built
+
+## Features:
 
 - Lists installed user apps with their last update date and how many days ago they were updated.
 - Sorts apps by oldest update first by default.
@@ -19,15 +23,18 @@ Features:
 - Includes a toggle for showing system apps.
 - Provides an About & Security screen explaining the 90-day benchmark and update timestamp.
 
-Tools and technologies
+## Tools and technologies
+
 Antigravity, Kotlin, Jetpack Compose
 
-Download
+## Download
+
 [Download the APK](app-debug.apk)
 
 This is a debug build for testing.
 
-Screenshots
+## Screenshots
+
 <img width="360" alt="App screenshot 1" src="https://github.com/user-attachments/assets/edaa0897-82c7-4e7a-b4b8-30527d1c8a29" />
 
 <img width="360" alt="App screenshot 2" src="https://github.com/user-attachments/assets/ac6483c6-005b-4f01-b292-80a7d01898fb" />
